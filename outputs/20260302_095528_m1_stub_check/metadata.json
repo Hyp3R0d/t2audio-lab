@@ -1,0 +1,64 @@
+{
+  "artifacts": {
+    "audio_0": "audio_0.wav",
+    "log": "log.txt"
+  },
+  "config_path": "C:\\Projects\\multiModel\\t2audio-lab\\configs\\infer.yaml",
+  "environment": {
+    "accelerate_version": "not_installed",
+    "cuda_available": false,
+    "diffusers_version": "not_installed",
+    "mps_available": false,
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.14.3",
+    "torch_version": "not_installed",
+    "torchaudio_version": "not_installed",
+    "transformers_version": "not_installed"
+  },
+  "generation": {
+    "FALLBACK_TO_STUB": true,
+    "assumed_sample_rate": false,
+    "audio_length_in_s": 5.0,
+    "backend_requested": "stub",
+    "backend_used": "stub",
+    "component_adapters": {
+      "diffusion": {
+        "diffusion_type": "stub"
+      },
+      "text_encoder": {
+        "encoder_type": "stub_hash"
+      },
+      "vocoder": {
+        "vocoder_type": "stub_procedural"
+      }
+    },
+    "device": "cpu",
+    "dtype": "float32",
+    "fallback_reason": "backend explicitly set to stub",
+    "fallback_traceback": "",
+    "guidance_scale": 2.5,
+    "model_id": "cvssp/audioldm2",
+    "negative_prompt": "Low quality.",
+    "num_inference_steps": 25,
+    "num_waveforms_per_prompt": 1,
+    "pipeline_type": "audioldm2",
+    "prompt": "rain in a forest",
+    "sample_rate": 16000,
+    "seed": 42,
+    "torch_dtype": "float32",
+    "waveform_stats": [
+      {
+        "duration_s": 5.0,
+        "max": 0.9305563712,
+        "mean": 0.0001081738,
+        "min": -0.95,
+        "num_samples": 80000,
+        "peak": 0.95,
+        "rms": 0.2573860864,
+        "std": 0.2573860636
+      }
+    ]
+  },
+  "output_dir": "C:\\Projects\\multiModel\\t2audio-lab\\outputs\\20260302_095528_m1_stub_check",
+  "run_name": "m1_stub_check"
+}

@@ -1,0 +1,23 @@
+backend: diffusers
+pipeline_type: audioldm2
+model_id: cvssp/audioldm2
+device: auto
+dtype: auto
+sample_rate: 16000
+lora_path: null
+lora_scale: 1.0
+
+prompt: "high quality rain sound in a forest"
+negative_prompt: "Low quality."
+seed: 42
+audio_length_in_s: 5.0
+num_inference_steps: 25
+guidance_scale: 2.5
+num_waveforms_per_prompt: 1
+
+output:
+  root_dir: outputs
+  run_name: m4_infer
+  save_log: true
+  save_wav: true
+  save_metadata: true

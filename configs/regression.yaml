@@ -1,0 +1,35 @@
+regression:
+  backend: "diffusers"
+  pipeline_type: "audioldm2"
+  model_id: "cvssp/audioldm2"
+  device: "auto"
+  dtype: "auto"
+  sample_rate: 16000
+  prompts:
+    - prompt: "rain in a forest, high quality"
+      seed: 0
+      duration_s: 5.0
+    - prompt: "footsteps on gravel, high quality"
+      seed: 1
+      duration_s: 5.0
+  num_inference_steps: 25
+  guidance_scale: 2.5
+  negative_prompt: "Low quality."
+  lora_path: null
+  lora_scale: 1.0
+
+tolerances:
+  mean_abs: 1.0e-4
+  std_rel: 0.05
+  peak_abs: 0.02
+  rms_rel: 0.10
+  silence_ratio_abs: 0.10
+
+golden:
+  enabled: true
+  golden_json: "tests/golden_signatures.json"
+  update_golden: false
+
+output:
+  run_name: "m5_regression"
+  output_dir: "outputs"

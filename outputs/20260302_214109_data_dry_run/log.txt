@@ -1,0 +1,4 @@
+2026-03-02 21:41:09 | INFO | t2audio.data | Starting data dry-run
+2026-03-02 21:41:11 | INFO | t2audio.data | Batch 0 stats: {'batch_index': 0, 'batch_size': 2, 'avg_duration_s': 5.0, 'min_duration_s': 5.0, 'max_duration_s': 5.0, 'avg_peak': 0.299988, 'sample_caption': 'Rain falling gently on a rooftop', 'sample_path': 'C:\\Projects\\multiModel\\t2audio-lab\\data\\custom\\audio\\sample2.wav', 'mel_shape': [64, 501]}
+2026-03-02 21:41:12 | INFO | t2audio.data | Batch 1 stats: {'batch_index': 1, 'batch_size': 2, 'avg_duration_s': 5.0, 'min_duration_s': 5.0, 'max_duration_s': 5.0, 'avg_peak': 0.299988, 'sample_caption': 'Birds chirping in the morning forest', 'sample_path': 'C:\\Projects\\multiModel\\t2audio-lab\\data\\custom\\audio\\sample4.wav', 'mel_shape': [64, 501]}
+2026-03-02 21:41:12 | INFO | t2audio.data | Dry-run summary saved to C:\Projects\multiModel\t2audio-lab\outputs\20260302_214109_data_dry_run\metadata.json

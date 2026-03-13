@@ -1,0 +1,149 @@
+{
+  "artifacts": {
+    "audio_0": "audio_0.wav",
+    "log": "log.txt",
+    "zip_path": ""
+  },
+  "config_path": "C:\\Projects\\multiModel\\t2audio-lab\\configs\\infer.yaml",
+  "environment": {
+    "accelerate_version": "1.12.0",
+    "cuda_available": false,
+    "diffusers_version": "0.36.0",
+    "gradio_version": "6.8.0",
+    "mps_available": false,
+    "peft_version": "0.18.1",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python_version": "3.10.0",
+    "safetensors_version": "0.7.0",
+    "torch_version": "2.10.0",
+    "torchaudio_version": "2.10.0",
+    "transformers_version": "4.47.1"
+  },
+  "generation": {
+    "FALLBACK_TO_STUB": false,
+    "assumed_sample_rate": false,
+    "audio_length_in_s": 5.0,
+    "backend_requested": "diffusers",
+    "backend_used": "toy_mel_lora",
+    "cache_hit": false,
+    "component_adapters": {
+      "diffusion": {
+        "adapter_type": "toy_mel_diffusion"
+      },
+      "text_encoder": {
+        "encoder_type": "hash_tensor"
+      },
+      "vocoder": {
+        "vocoder_type": "stub_procedural"
+      }
+    },
+    "device": "cpu",
+    "dtype": "float32",
+    "fallback_reason": "",
+    "fallback_to_stub": false,
+    "fallback_traceback": "",
+    "generation_elapsed_s": 0.9571,
+    "guidance_scale": 2.5,
+    "lora_backend": "toy_mel_diffusion",
+    "lora_error": "",
+    "lora_loaded": true,
+    "lora_path": "outputs\\20260302_221630_m4_lora_train\\lora",
+    "lora_scale": 1.0,
+    "model_id": "cvssp/audioldm2",
+    "negative_prompt": "Low quality.",
+    "num_inference_steps": 25,
+    "num_waveforms_per_prompt": 1,
+    "pipeline_type": "audioldm2",
+    "prompt": "high quality rain sound in a forest",
+    "sample_rate": 16000,
+    "seed": 42,
+    "stage_times": {
+      "diffusion_s": 0.8768,
+      "load_s": 0.0663,
+      "save_s": 0.0157
+    },
+    "torch_dtype": "float32",
+    "toy_lora_metadata": {
+      "data": {
+        "batch_size": 8,
+        "cache_mel": true,
+        "dataset": "custom",
+        "duration_s": 5.0,
+        "fmax": 8000,
+        "fmin": 20,
+        "hop_length": 160,
+        "n_mels": 64,
+        "num_workers": 4,
+        "pad_mode": "repeat",
+        "return_mel": true,
+        "root_dir": "data/custom",
+        "shuffle": true,
+        "split": "train",
+        "target_sr": 16000,
+        "win_length": 400
+      },
+      "git_commit": "unknown",
+      "global_step": 200,
+      "lora": {
+        "alpha": 16,
+        "bias": "none",
+        "dropout": 0.0,
+        "lora_scale_infer": 1.0,
+        "r": 8,
+        "target": "unet",
+        "target_modules": [
+          "to_q",
+          "to_k",
+          "to_v",
+          "to_out.0"
+        ]
+      },
+      "matched_modules": [
+        "attn.to_q",
+        "attn.to_k",
+        "attn.to_v",
+        "attn.to_out.0"
+      ],
+      "model_id": "cvssp/audioldm2",
+      "pipeline_type": "audioldm2",
+      "toy_model": {
+        "hidden_dim": 128,
+        "max_timesteps": 1000,
+        "n_mels": 64,
+        "text_embedding_dim": 256
+      },
+      "training_backend_requested": "diffusers",
+      "training_backend_used": "toy_mel_diffusion"
+    },
+    "waveform_stats": [
+      {
+        "duration_s": 5.0,
+        "max": 0.95,
+        "mean": -5.05335e-05,
+        "min": -0.8993087861,
+        "num_samples": 80000,
+        "peak": 0.95,
+        "rms": 0.2830619921,
+        "std": 0.2830619876
+      }
+    ]
+  },
+  "output_dir": "C:\\Projects\\multiModel\\t2audio-lab\\outputs\\20260303_194022_m4_infer",
+  "run_name": "m4_infer",
+  "ui_inputs": {
+    "backend": "diffusers",
+    "device": "auto",
+    "dtype": "auto",
+    "duration_s": 5.0,
+    "guidance": 2.5,
+    "lora_path": "outputs\\20260302_221630_m4_lora_train\\lora",
+    "lora_scale": 1.0,
+    "model_id": "cvssp/audioldm2",
+    "negative_prompt": "Low quality.",
+    "num_waveforms": 1,
+    "pipeline_type": "audioldm2",
+    "prompt": "high quality rain sound in a forest",
+    "seed": 42,
+    "steps": 25
+  }
+}

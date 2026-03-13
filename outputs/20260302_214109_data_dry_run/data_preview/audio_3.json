@@ -1,0 +1,13 @@
+{
+  "caption": "Car engine starting and driving away",
+  "duration_s": 5.0,
+  "id": "c218a4591754",
+  "path": "C:\\Projects\\multiModel\\t2audio-lab\\data\\custom\\audio\\sample3.wav",
+  "waveform_stats": {
+    "duration_s": 5.0,
+    "mean": 0.0,
+    "num_samples": 80000.0,
+    "peak": 0.29998779296875,
+    "std": 0.21210983395576477
+  }
+}

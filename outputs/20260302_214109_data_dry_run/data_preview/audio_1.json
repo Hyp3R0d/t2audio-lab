@@ -1,0 +1,13 @@
+{
+  "caption": "A dog barking loudly in the park",
+  "duration_s": 5.0,
+  "id": "41047fd81e2d",
+  "path": "C:\\Projects\\multiModel\\t2audio-lab\\data\\custom\\audio\\sample1.wav",
+  "waveform_stats": {
+    "duration_s": 5.0,
+    "mean": 0.0,
+    "num_samples": 80000.0,
+    "peak": 0.29998779296875,
+    "std": 0.212110236287117
+  }
+}

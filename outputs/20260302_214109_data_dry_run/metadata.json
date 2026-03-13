@@ -1,0 +1,50 @@
+{
+  "avg_batch_duration_s": 5.0,
+  "batch_summaries": [
+    {
+      "avg_duration_s": 5.0,
+      "avg_peak": 0.299988,
+      "batch_index": 0,
+      "batch_size": 2,
+      "max_duration_s": 5.0,
+      "mel_shape": [
+        64,
+        501
+      ],
+      "min_duration_s": 5.0,
+      "sample_caption": "Rain falling gently on a rooftop",
+      "sample_path": "C:\\Projects\\multiModel\\t2audio-lab\\data\\custom\\audio\\sample2.wav"
+    },
+    {
+      "avg_duration_s": 5.0,
+      "avg_peak": 0.299988,
+      "batch_index": 1,
+      "batch_size": 2,
+      "max_duration_s": 5.0,
+      "mel_shape": [
+        64,
+        501
+      ],
+      "min_duration_s": 5.0,
+      "sample_caption": "Birds chirping in the morning forest",
+      "sample_path": "C:\\Projects\\multiModel\\t2audio-lab\\data\\custom\\audio\\sample4.wav"
+    }
+  ],
+  "cache_dir": "C:\\Projects\\multiModel\\t2audio-lab\\data\\custom\\.cache\\mel",
+  "cache_mel": true,
+  "caption_examples": [
+    "Rain falling gently on a rooftop",
+    "A dog barking loudly in the park",
+    "Birds chirping in the morning forest",
+    "Car engine starting and driving away"
+  ],
+  "dataset": "custom",
+  "elapsed_s": 2.5009,
+  "num_batches_inspected": 2,
+  "num_dataset_samples": 5,
+  "num_preview_files": 4,
+  "num_samples_seen": 4,
+  "return_mel": true,
+  "root_dir": "C:\\Projects\\multiModel\\t2audio-lab\\data\\custom",
+  "split": "train"
+}

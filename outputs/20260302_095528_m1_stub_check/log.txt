@@ -1,0 +1,7 @@
+2026-03-02 09:55:28 | INFO | t2audio | Loaded config from C:\Projects\multiModel\t2audio-lab\configs\infer.yaml
+2026-03-02 09:55:28 | INFO | t2audio | Run directory: C:\Projects\multiModel\t2audio-lab\outputs\20260302_095528_m1_stub_check
+2026-03-02 09:55:28 | INFO | t2audio | Requested backend=stub pipeline_type=audioldm2 model_id=cvssp/audioldm2
+2026-03-02 09:55:28 | WARNING | t2audio | FALLBACK_TO_STUB: true
+2026-03-02 09:55:28 | WARNING | t2audio | Fallback reason: backend explicitly set to stub
+2026-03-02 09:55:28 | INFO | t2audio | Saved waveform 0 to C:\Projects\multiModel\t2audio-lab\outputs\20260302_095528_m1_stub_check\audio_0.wav
+2026-03-02 09:55:28 | INFO | t2audio | Saved metadata to C:\Projects\multiModel\t2audio-lab\outputs\20260302_095528_m1_stub_check\metadata.json

@@ -1,0 +1,5 @@
+2026-03-02 09:24:31 | INFO | t2audio | Loaded config from configs/infer.yaml
+2026-03-02 09:24:31 | INFO | t2audio | Run directory: C:\Projects\multiModel\t2audio-lab\outputs\20260302_092431_m0_dummy
+2026-03-02 09:24:32 | INFO | t2audio | Prompt: gentle rain with distant thunder in a city alley
+2026-03-02 09:24:32 | INFO | t2audio | Saved audio to C:\Projects\multiModel\t2audio-lab\outputs\20260302_092431_m0_dummy\audio.wav
+2026-03-02 09:24:32 | INFO | t2audio | Saved metadata to C:\Projects\multiModel\t2audio-lab\outputs\20260302_092431_m0_dummy\metadata.json

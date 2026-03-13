@@ -1,0 +1,30 @@
+2026-03-02 22:16:34 | WARNING | t2audio.train | Requested training backend 'diffusers' is not implemented yet. Falling back to toy_mel_diffusion.
+2026-03-02 22:16:34 | INFO | t2audio.train | LoRA target modules=['to_q', 'to_k', 'to_v', 'to_out.0'] matched modules count=4
+2026-03-02 22:16:34 | INFO | t2audio.train | Training start: backend_used=toy_mel_diffusion total_steps=200
+2026-03-02 22:16:34 | INFO | t2audio.train | Git commit: unknown
+2026-03-02 22:16:36 | INFO | t2audio.train | step=1 loss=1.001988 lr=0.00001000 elapsed_s=2.3171
+2026-03-02 22:16:54 | INFO | t2audio.train | step=10 loss=1.020520 lr=0.00005500 elapsed_s=2.0501
+2026-03-02 22:17:14 | INFO | t2audio.train | step=20 loss=1.019156 lr=0.00010000 elapsed_s=2.0611
+2026-03-02 22:17:34 | INFO | t2audio.train | step=30 loss=1.028496 lr=0.00010000 elapsed_s=1.9457
+2026-03-02 22:17:53 | INFO | t2audio.train | step=40 loss=1.001406 lr=0.00010000 elapsed_s=1.8921
+2026-03-02 22:18:13 | INFO | t2audio.train | step=50 loss=1.013075 lr=0.00010000 elapsed_s=1.8804
+2026-03-02 22:18:13 | INFO | t2audio.train | Saved LoRA adapter and checkpoint at step=50
+2026-03-02 22:18:32 | INFO | t2audio.train | step=60 loss=1.015644 lr=0.00010000 elapsed_s=2.0659
+2026-03-02 22:18:53 | INFO | t2audio.train | step=70 loss=1.012250 lr=0.00010000 elapsed_s=2.0480
+2026-03-02 22:19:13 | INFO | t2audio.train | step=80 loss=1.005255 lr=0.00010000 elapsed_s=1.8965
+2026-03-02 22:19:32 | INFO | t2audio.train | step=90 loss=1.006791 lr=0.00010000 elapsed_s=1.9613
+2026-03-02 22:19:57 | INFO | t2audio.train | step=100 loss=1.024920 lr=0.00010000 elapsed_s=2.3791
+2026-03-02 22:19:57 | INFO | t2audio.train | Saved LoRA adapter and checkpoint at step=100
+2026-03-02 22:20:22 | INFO | t2audio.train | step=110 loss=1.011994 lr=0.00010000 elapsed_s=2.6307
+2026-03-02 22:20:49 | INFO | t2audio.train | step=120 loss=1.018179 lr=0.00010000 elapsed_s=2.6165
+2026-03-02 22:21:14 | INFO | t2audio.train | step=130 loss=0.986216 lr=0.00010000 elapsed_s=2.5974
+2026-03-02 22:21:40 | INFO | t2audio.train | step=140 loss=1.002033 lr=0.00010000 elapsed_s=2.5746
+2026-03-02 22:22:05 | INFO | t2audio.train | step=150 loss=1.019762 lr=0.00010000 elapsed_s=2.5188
+2026-03-02 22:22:06 | INFO | t2audio.train | Saved LoRA adapter and checkpoint at step=150
+2026-03-02 22:22:30 | INFO | t2audio.train | step=160 loss=0.999098 lr=0.00010000 elapsed_s=2.4368
+2026-03-02 22:22:54 | INFO | t2audio.train | step=170 loss=1.003894 lr=0.00010000 elapsed_s=2.4286
+2026-03-02 22:23:18 | INFO | t2audio.train | step=180 loss=1.011263 lr=0.00010000 elapsed_s=2.4713
+2026-03-02 22:23:43 | INFO | t2audio.train | step=190 loss=1.007281 lr=0.00010000 elapsed_s=2.4569
+2026-03-02 22:24:07 | INFO | t2audio.train | step=200 loss=1.013570 lr=0.00010000 elapsed_s=2.4532
+2026-03-02 22:24:08 | INFO | t2audio.train | Saved LoRA adapter and checkpoint at step=200
+2026-03-02 22:24:08 | INFO | t2audio.train | Training completed successfully at step=200

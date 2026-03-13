@@ -1,0 +1,30 @@
+{
+  "artifacts": {
+    "audio": "audio.wav",
+    "log": "log.txt"
+  },
+  "config_path": "C:\\Projects\\multiModel\\t2audio-lab\\configs\\infer.yaml",
+  "generation": {
+    "debug": {
+      "device": "cpu",
+      "latent_shape": [
+        64,
+        250
+      ],
+      "pipeline_mode": "dummy_m0",
+      "text_embedding_shape": [
+        256
+      ]
+    },
+    "duration_s": 4.0,
+    "duration_s_actual": 4.0,
+    "guidance": 3.5,
+    "negative_prompt": "",
+    "num_samples": 64000,
+    "prompt": "gentle rain with distant thunder in a city alley",
+    "sample_rate": 16000,
+    "seed": 1234,
+    "steps": 24
+  },
+  "run_name": "m0_dummy"
+}

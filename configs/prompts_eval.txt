@@ -1,0 +1,6 @@
+# One prompt per line.
+rain hitting a window at night, high quality
+footsteps on gravel, high quality
+city traffic ambience in the evening, high quality
+distant thunder over a forest, high quality
+small dog barking in a park, high quality

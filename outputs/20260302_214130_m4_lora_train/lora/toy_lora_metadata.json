@@ -1,0 +1,52 @@
+{
+  "data": {
+    "batch_size": 8,
+    "cache_mel": true,
+    "dataset": "custom",
+    "duration_s": 5.0,
+    "fmax": 8000,
+    "fmin": 20,
+    "hop_length": 160,
+    "n_mels": 64,
+    "num_workers": 4,
+    "pad_mode": "repeat",
+    "return_mel": true,
+    "root_dir": "data/custom",
+    "shuffle": true,
+    "split": "train",
+    "target_sr": 16000,
+    "win_length": 400
+  },
+  "git_commit": "unknown",
+  "global_step": 20,
+  "lora": {
+    "alpha": 16,
+    "bias": "none",
+    "dropout": 0.0,
+    "lora_scale_infer": 1.0,
+    "r": 8,
+    "target": "unet",
+    "target_modules": [
+      "to_q",
+      "to_k",
+      "to_v",
+      "to_out.0"
+    ]
+  },
+  "matched_modules": [
+    "attn.to_q",
+    "attn.to_k",
+    "attn.to_v",
+    "attn.to_out.0"
+  ],
+  "model_id": "cvssp/audioldm2",
+  "pipeline_type": "audioldm2",
+  "toy_model": {
+    "hidden_dim": 128,
+    "max_timesteps": 1000,
+    "n_mels": 64,
+    "text_embedding_dim": 256
+  },
+  "training_backend_requested": "diffusers",
+  "training_backend_used": "toy_mel_diffusion"
+}

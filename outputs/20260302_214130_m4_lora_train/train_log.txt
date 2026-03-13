@@ -1,0 +1,9 @@
+2026-03-02 21:41:48 | WARNING | t2audio.train | Requested training backend 'diffusers' is not implemented yet. Falling back to toy_mel_diffusion.
+2026-03-02 21:41:48 | INFO | t2audio.train | LoRA target modules=['to_q', 'to_k', 'to_v', 'to_out.0'] matched modules count=4
+2026-03-02 21:41:49 | INFO | t2audio.train | Training start: backend_used=toy_mel_diffusion total_steps=20
+2026-03-02 21:41:49 | INFO | t2audio.train | Git commit: unknown
+2026-03-02 21:41:51 | INFO | t2audio.train | step=1 loss=1.001988 lr=0.00001000 elapsed_s=2.1106
+2026-03-02 21:42:09 | INFO | t2audio.train | step=10 loss=1.020520 lr=0.00005500 elapsed_s=1.9060
+2026-03-02 21:42:28 | INFO | t2audio.train | step=20 loss=1.019156 lr=0.00010000 elapsed_s=1.8835
+2026-03-02 21:42:28 | INFO | t2audio.train | Saved LoRA adapter and checkpoint at step=20
+2026-03-02 21:42:28 | INFO | t2audio.train | Training completed successfully at step=20

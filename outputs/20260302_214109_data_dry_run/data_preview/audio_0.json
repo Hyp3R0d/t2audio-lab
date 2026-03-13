@@ -1,0 +1,13 @@
+{
+  "caption": "Rain falling gently on a rooftop",
+  "duration_s": 5.0,
+  "id": "1c2297d3b558",
+  "path": "C:\\Projects\\multiModel\\t2audio-lab\\data\\custom\\audio\\sample2.wav",
+  "waveform_stats": {
+    "duration_s": 5.0,
+    "mean": 0.0,
+    "num_samples": 80000.0,
+    "peak": 0.29998779296875,
+    "std": 0.2121111899614334
+  }
+}

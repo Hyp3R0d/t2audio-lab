@@ -1,0 +1,31 @@
+eval:
+  backend: "diffusers"
+  pipeline_type: "audioldm2"
+  model_id: "cvssp/audioldm2"
+  device: "auto"
+  dtype: "auto"
+  target_sr: 16000
+  num_inference_steps: 25
+  guidance_scale: 2.5
+  audio_length_in_s: 5.0
+  num_waveforms_per_prompt: 1
+  seed_base: 42
+  prompts_file: "configs/prompts_eval.txt"
+  negative_prompt: "Low quality."
+  max_samples: 20
+  save_topk: 5
+  lora_path: null
+  lora_scale: 1.0
+
+metrics:
+  clap:
+    enabled: true
+    model_id: "laion/clap-htsat-unfused"
+  audio_stats:
+    enabled: true
+    silence_threshold: 1.0e-4
+    clip_threshold: 0.99
+
+output:
+  run_name: "m5_eval"
+  output_dir: "outputs"

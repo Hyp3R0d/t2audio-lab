@@ -1,0 +1,49 @@
+train:
+  backend: "diffusers"
+  model_id: "cvssp/audioldm2"
+  pipeline_type: "audioldm2"
+  device: "auto"
+  dtype: "auto"
+  output_dir: "outputs"
+  run_name: "m4_lora_train"
+  max_steps: 200
+  batch_size: 2
+  grad_accum_steps: 4
+  lr: 1.0e-4
+  weight_decay: 0.0
+  max_grad_norm: 1.0
+  warmup_steps: 20
+  save_every: 50
+  log_every: 10
+  num_workers: 4
+  seed: 42
+  mixed_precision: "fp16"
+  resume_from: null
+  ema: false
+
+lora:
+  target: "unet"
+  r: 8
+  alpha: 16
+  dropout: 0.0
+  target_modules: ["to_q", "to_k", "to_v", "to_out.0"]
+  bias: "none"
+  lora_scale_infer: 1.0
+
+data:
+  dataset: "custom"
+  root_dir: "data/custom"
+  split: "train"
+  target_sr: 16000
+  duration_s: 5.0
+  pad_mode: "repeat"
+  return_mel: true
+  cache_mel: true
+  n_mels: 64
+  hop_length: 160
+  win_length: 400
+  fmin: 20
+  fmax: 8000
+  num_workers: 4
+  batch_size: 8
+  shuffle: true
